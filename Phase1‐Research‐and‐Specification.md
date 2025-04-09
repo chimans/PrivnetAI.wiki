@@ -11,7 +11,7 @@ Establish formal foundations of PrivNet.AI’s architecture by exploring cutting
 
 ## 📊 Overview Diagram
 
-![Phase 1 Diagram](../assets/privnet_phase1_diagram.png)
+![Phase 1 Diagram](https://github.com/user-attachments/assets/7ae34984-4c9f-49b7-be43-37dcbb3042f9)
 
 ---
 
