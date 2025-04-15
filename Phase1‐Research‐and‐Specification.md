@@ -37,7 +37,7 @@ Focus: **Graph representation learning on encrypted structures**
 
 ---
 
-## 📐 Mathematical Foundations
+## 📐 [Mathematical Foundations](https://github.com/chimans/PrivnetAI/wiki/Mathematical-Foundations)
 
 Focus: **Algebraic Geometry, Topology & Category Theory**
 
